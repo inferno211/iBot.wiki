@@ -1,1 +1,1 @@
-Welcome to the iBot wiki!
+Witaj na stronie wiki bota iBot dla TeamSpeak 3.
