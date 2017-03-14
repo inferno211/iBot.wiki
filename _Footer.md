@@ -1,0 +1,1 @@
+iBot Copyright (C) 2017 Piotr 'Inferno' Grencel
